@@ -1,0 +1,14 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.fouryou.foursync",
+   "sha256_cert_fingerprints": [
+    "BB:D9:E8:50:9B:B6:DD:A7:8B:EE:90:DC:23:CF:0D:3F:F1:47:29:C9:62:AF:64:BA:3C:3A:72:EA:9A:35:34:E2"
+   ]
+  }
+ }
+]
