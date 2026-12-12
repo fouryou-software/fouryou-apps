@@ -2,15 +2,20 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-6uCH9RJajqHN34vOD872tFw0uepXu0uIpNQZbq91dyM='; style-src 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-YvLERl32C3LiwcGV49AMdYjB/JTSdmFKkgeO8cXaIDs='; style-src 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>4U Sync · Cartas de deseo · Desire cards</title>
+<title>4U Sync · Cartas de deseo para parejas, amigos y familia</title>
 <meta name="description" content="Cartas de deseo para parejas, amigos y familia: cada quien desliza en privado y solo se revelan los sí mutuos. Pago único, sin suscripción.">
 <link rel="canonical" href="https://fouryou.io/4usync/">
+<link rel="alternate" hreflang="es" href="https://fouryou.io/4usync/">
+<link rel="alternate" hreflang="en" href="https://fouryou.io/en/4usync/">
+<link rel="alternate" hreflang="x-default" href="https://fouryou.io/en/4usync/">
+<meta property="og:locale" content="es_MX">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FOURYOU">
-<meta property="og:title" content="4U Sync · Cartas de deseo · Desire cards">
+<meta property="og:title" content="4U Sync · Cartas de deseo para parejas, amigos y familia">
 <meta property="og:description" content="Cartas de deseo para parejas, amigos y familia: cada quien desliza en privado y solo se revelan los sí mutuos. Pago único, sin suscripción.">
 <meta property="og:url" content="https://fouryou.io/4usync/">
 <meta property="og:image" content="https://fouryou.io/assets/og-4usync-es.jpg">
@@ -18,7 +23,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="4U Sync: Descubran qué quieren hacer juntos">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "@id": "https://fouryou.io/4usync/#app", "name": "4U Sync", "url": "https://fouryou.io/4usync/", "applicationCategory": "LifestyleApplication", "operatingSystem": "iOS, Android", "inLanguage": ["es", "en"], "description": "No es una dating app: es un espacio privado para coincidir con las personas que tú invitas: pareja, amigos o familia. Cada quien desliza por su lado cartas de ideas: citas, viajes, planes y, solo si todos son mayores de 18 y lo activan, temas para adultos. Solo se revelan los sí mutuos.", "publisher": {"@type": "Organization", "@id": "https://fouryou.io/#org", "name": "FOURYOU Software", "url": "https://fouryou.io/"}, "image": "https://fouryou.io/assets/app-4usync-256.png"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "@id": "https://fouryou.io/4usync/#app", "name": "4U Sync", "url": "https://fouryou.io/4usync/", "applicationCategory": "LifestyleApplication", "operatingSystem": "iOS, Android", "inLanguage": "es", "description": "No es una dating app: es un espacio privado para coincidir con las personas que tú invitas: pareja, amigos o familia. Cada quien desliza por su lado cartas de ideas: citas, viajes, planes y, solo si todos son mayores de 18 y lo activan, temas para adultos. Solo se revelan los sí mutuos.", "publisher": {"@type": "Organization", "@id": "https://fouryou.io/#org", "name": "FOURYOU Software", "url": "https://fouryou.io/"}, "image": "https://fouryou.io/assets/app-4usync-256.png"}</script>
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -70,32 +75,24 @@ li{margin:4px 0}
 .store{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 18px;border:1px solid var(--line);border-radius:12px;text-decoration:none;font-weight:600;margin:12px 0 4px}
 .store[aria-disabled="true"]{opacity:.6;cursor:not-allowed}
 .store svg{width:20px;height:20px}
-.note{color:var(--mut);font-size:14px;margin:0}
+.note{color:var(--mut);font-size:14px;margin:0}.note+.note{margin-top:14px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
 footer{max-width:880px;margin:0 auto;padding:0 16px 40px;color:var(--mut);font-size:14px;display:flex;flex-wrap:wrap;align-items:center;gap:0 20px}
 footer a,footer span{display:inline-flex;align-items:center;min-height:44px}</style>
-<script>if(!location.hash&&!/^es\b/i.test(navigator.language||''))location.replace('#en');</script>
+<script>if(location.hash==='#en')location.replace('/en/4usync/');</script>
 </head>
 <body>
-<header class="top"><a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"><path d="M10 10v13a7 7 0 0 0 7 7h21M30 10v37a7 7 0 0 0 7 7h10a7 7 0 0 0 7-7V30"/></g></svg>FOURYOU</a><a class="lang" href="#en" hreflang="en" lang="en">English</a></header>
+<header class="top"><a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"><path d="M10 10v13a7 7 0 0 0 7 7h21M30 10v37a7 7 0 0 0 7 7h10a7 7 0 0 0 7-7V30"/></g></svg>FOURYOU</a><a class="lang" href="/en/4usync/" hreflang="en" lang="en">English</a></header>
 <main>
 <a class="app" href="/4usync/"><svg viewBox="7 7 50 50" aria-hidden="true" focusable="false"><path d="M10 10v13a7 7 0 0 0 7 7h21M30 10v37a7 7 0 0 0 7 7h10a7 7 0 0 0 7-7V30" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr">4U </span>Sync</a>
 <picture><source srcset="/assets/app-4usync-claro-256.png" media="(prefers-color-scheme: light)"><img class="appicon" src="/assets/app-4usync-256.png" width="96" height="96" alt=""></picture>
 <h1 class="ph"><svg viewBox="7 7 50 50" aria-hidden="true" focusable="false"><path d="M10 10v13a7 7 0 0 0 7 7h21M30 10v37a7 7 0 0 0 7 7h10a7 7 0 0 0 7-7V30" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr">4U </span>Sync: cartas de deseo donde solo se revelan los sí mutuos</h1>
 <p class="lead">La app que dice lo que no te atreves a decir. No es una dating app: es un espacio privado para coincidir con las personas que tú invitas: pareja, amigos o familia. Cada quien desliza por su lado cartas de ideas: citas, viajes, planes y, solo si todos son mayores de 18 y lo activan, temas para adultos. Solo se revelan los sí mutuos.</p>
+<p class="note">La única excepción la eliges tú: si das un súper deseo y tu pareja pasa esa carta, la app le avisa.</p>
 <p class="note">Android primero; iPhone después.</p>
 <p><a class="try" href="/#sync">Probar la demo en fouryou.io</a></p>
 <h2>Legal y ayuda</h2>
 <ul class="cards"><li><a href="/4usync/privacy"><strong>Privacidad</strong></a></li><li><a href="/4usync/terms"><strong>Términos</strong></a></li><li><a href="/4usync/help"><strong>Ayuda</strong></a></li><li><a href="/4usync/delete-account"><strong>Borrar cuenta</strong></a></li></ul>
-<div class="sep" id="en" lang="en">English</div>
-<div lang="en">
-<h2 class="ph"><svg viewBox="7 7 50 50" aria-hidden="true" focusable="false"><path d="M10 10v13a7 7 0 0 0 7 7h21M30 10v37a7 7 0 0 0 7 7h10a7 7 0 0 0 7-7V30" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr">4U </span>Sync: desire cards where only mutual yeses are revealed</h2>
-<p class="lead">The app that says what you don't dare to say. Not a dating app: a private space to match with the people you invite: your partner, friends or family. Each person swipes idea cards on their own: dates, trips, plans and, only if everyone is over 18 and turns it on, adult topics. Only mutual yeses are revealed.</p>
-<p class="note">Android first; iPhone next.</p>
-<p><a class="try" href="/en/#sync">Try the demo on fouryou.io</a></p>
-<h2>Legal and help</h2>
-<ul class="cards"><li><a href="/4usync/privacy#en"><strong>Privacy</strong></a></li><li><a href="/4usync/terms#en"><strong>Terms</strong></a></li><li><a href="/4usync/help#en"><strong>Help</strong></a></li><li><a href="/4usync/delete-account#en"><strong>Delete account</strong></a></li></ul>
-</div>
 </main>
 <footer><span>© 2026 FOURYOU Software</span><a href="/legal/">Legal y soporte ·&nbsp;<span lang="en">Legal and support</span></a><a href="/">fouryou.io</a></footer>
 </body>
